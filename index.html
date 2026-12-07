@@ -61,19 +61,19 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <body>
 <div class="header">
   <h1>&#128021; Neoteric Brands Client Map</h1>
-  <div class="stats"><strong>589</strong> locations &bull; <strong>49</strong> states/regions</div>
+  <div class="stats"><strong>593</strong> locations &bull; <strong>49</strong> states/regions</div>
   <div class="controls">
     <select id="stateFilter">
       <option value="all">All States</option>
 <option value="Alabama">Alabama (1)</option>
-<option value="Arizona">Arizona (20)</option>
+<option value="Arizona">Arizona (21)</option>
 <option value="Arkansas">Arkansas (4)</option>
 <option value="Bahamas">Bahamas (1)</option>
 <option value="California">California (94)</option>
 <option value="Colorado">Colorado (84)</option>
-<option value="Connecticut">Connecticut (1)</option>
+<option value="Connecticut">Connecticut (2)</option>
 <option value="Delaware">Delaware (3)</option>
-<option value="Florida">Florida (25)</option>
+<option value="Florida">Florida (26)</option>
 <option value="Georgia">Georgia (12)</option>
 <option value="Hawaii">Hawaii (4)</option>
 <option value="Idaho">Idaho (5)</option>
@@ -83,7 +83,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <option value="Kansas">Kansas (1)</option>
 <option value="Kentucky">Kentucky (6)</option>
 <option value="Louisiana">Louisiana (2)</option>
-<option value="Maine">Maine (12)</option>
+<option value="Maine">Maine (13)</option>
 <option value="Maryland">Maryland (5)</option>
 <option value="Massachusetts">Massachusetts (6)</option>
 <option value="Michigan">Michigan (6)</option>
@@ -118,9 +118,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
     <select id="typeFilter">
       <option value="all">All Types</option>
 <option value="Hotel">Hotel (163)</option>
-<option value="Restaurant / Bar / Cafe / Bakery">Restaurant / Bar / Cafe / Bakery (105)</option>
+<option value="Restaurant / Bar / Cafe / Bakery">Restaurant / Bar / Cafe / Bakery (106)</option>
 <option value="Gift Shop">Gift Shop (93)</option>
-<option value="Pet Business">Pet Business (76)</option>
+<option value="Pet Business">Pet Business (79)</option>
 <option value="Faire Client">Faire Client (29)</option>
 <option value="General Retail">General Retail (20)</option>
 <option value="Brewery">Brewery (18)</option>
@@ -149,9 +149,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <div class="legend">
   <h3>Client Types</h3>
   <div class="legend-item" data-type="Hotel"><span class="legend-dot" style="background:#3498DB">🏨</span>Hotel (163)</div>
-  <div class="legend-item" data-type="Restaurant / Bar / Cafe / Bakery"><span class="legend-dot" style="background:#E74C3C">🍽️</span>Restaurant / Bar / Cafe / Bakery (105)</div>
+  <div class="legend-item" data-type="Restaurant / Bar / Cafe / Bakery"><span class="legend-dot" style="background:#E74C3C">🍽️</span>Restaurant / Bar / Cafe / Bakery (106)</div>
   <div class="legend-item" data-type="Gift Shop"><span class="legend-dot" style="background:#9B59B6">🎁</span>Gift Shop (93)</div>
-  <div class="legend-item" data-type="Pet Business"><span class="legend-dot" style="background:#9CCC65">📍</span>Pet Business (76)</div>
+  <div class="legend-item" data-type="Pet Business"><span class="legend-dot" style="background:#9CCC65">📍</span>Pet Business (79)</div>
   <div class="legend-item" data-type="Faire Client"><span class="legend-dot" style="background:#00BCD4">🛍️</span>Faire Client (29)</div>
   <div class="legend-item" data-type="General Retail"><span class="legend-dot" style="background:#2ECC71">🏪</span>General Retail (20)</div>
   <div class="legend-item" data-type="Brewery"><span class="legend-dot" style="background:#D35400">🍺</span>Brewery (18)</div>
@@ -247,10 +247,10 @@ const markers = [
   {"name":"Four Seasons Resort Orlando at Walt Disney World® Resort","clientName":"Four Seasons Orlando","address":"10100 Dream Tree Blvd, Lake Buena Vista, FL 32836, USA","lat":28.4020568,"lon":-81.545536,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Dog Water Bowl","state":"Florida"},
   {"name":"Cole Hardware Cole Valley","clientName":"Cole Hardware Cole Valley","address":"Cole Hardware, 956, Cole Street, Cole Valley, Haight-Ashbury, Richmond District, San Francisco, California, 94117, United States","lat":37.76519,"lon":-122.44955,"type":"Hardware","allTypes":["Hardware"],"products":"Cat Treats, Custom Dog Treats, Bulk Dog Treats","state":"California"},
   {"name":"Hope Town Inn & Marina","clientName":"Hope Town Inn","address":"Abaco Hope Town, Elbow Cay, The Bahamas","lat":26.537993699999998,"lon":-76.96210870000002,"type":"Hotel","allTypes":["Hotel"],"products":"Coffee, Trail Mix, Nuts","state":"Bahamas"},
+  {"name":"Kimpton Sawyer Hotel","clientName":"Kimpton Sawyer","address":"500 J St, Sacramento, CA 95814, USA","lat":38.5816844,"lon":-121.4994812,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Dog Bandana","state":"California"},
   {"name":"The Karol Hotel, St. Petersburg Clearwater, a Tribute Portfolio Hotel","clientName":"The Karol Hotel","address":"2675 Ulmerton Rd, Clearwater, FL 33762, USA","lat":27.894596999999997,"lon":-82.669771,"type":"Hotel","allTypes":["Hotel"],"products":"Gummy Fruit Slices, M&Ms, Chocolate Chip Cookie Bites, Energy Squares","state":"Florida"},
   {"name":"Hilton Galveston Island Resort","clientName":"Hilton Galveston Island Resort","address":"5400 Seawall Blvd, Galveston, TX 77551, USA","lat":29.2707145,"lon":-94.821378,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Texas"},
   {"name":"Four Seasons Hotel Silicon Valley at East Palo Alto","clientName":"Four Seasons Silicon Valley","address":"2050 University Ave, East Palo Alto, CA 94303, USA","lat":37.4600861,"lon":-122.1416948,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Poop Bag Dispenser, Dog Bandana","state":"California"},
-  {"name":"Kimpton Sawyer Hotel","clientName":"Kimpton Sawyer","address":"500 J St, Sacramento, CA 95814, USA","lat":38.5816844,"lon":-121.4994812,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Dog Bandana","state":"California"},
   {"name":"Four Seasons Hotel Atlanta","clientName":"Four Seasons Atlanta","address":"75 14th St NE, Atlanta, GA 30309, USA","lat":33.7864557,"lon":-84.3853231,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Georgia"},
   {"name":"The Vinoy Resort & Golf Club, Autograph Collection","clientName":"The Vinoy Hotel","address":"501 5th Ave NE, St. Petersburg, FL 33701, USA","lat":27.7780658,"lon":-82.6303344,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Florida"},
   {"name":"Bottega","clientName":"La Bottega","address":"1331 2nd Ave, New York, NY 10021, USA","lat":40.767805800000005,"lon":-73.9593676,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"New York"},
@@ -639,7 +639,7 @@ const markers = [
   {"name":"Apple Valley Mountain Village & Cafe","clientName":"Apple Valley Mountain Village","address":"7138 E Lamar Alexander Pkwy, Townsend, TN 37882, USA","lat":35.6787561,"lon":-83.7823536,"type":"General Retail","allTypes":["General Retail"],"products":"Destination Dog Treats","state":"Tennessee"},
   {"name":"Bougie Beach Co.","clientName":"Bougie Beach Collective","address":"111 Los Altos St, Oxnard, CA 93035, USA","lat":34.1723412,"lon":-119.23333190000001,"type":"Boutique","allTypes":["Boutique"],"products":"Destination Dog Treats","state":"California"},
   {"name":"Crew LaLa","clientName":"Crew LaLa","address":"1309 Ashley River Rd, Charleston, SC 29407, USA","lat":32.7970128,"lon":-79.99870589999999,"type":"Pet Business","allTypes":["Pet Business"],"products":"Destination Dog Treats","state":"South Carolina"},
-  {"name":"JustsosoPet&Toys/Meeko Treats","clientName":"JustsosoPet&Toys/Meeko Treats","address":"Siloam Springs, Arkansas (approximate)","lat":36.18663,"lon":-94.54137,"type":"Pet Business","allTypes":["Pet Business"],"products":"Bulk Dog Treats","state":"Arkansas"},
+  {"name":"Meeko Treats","clientName":"Meeko Treats","address":"Siloam Springs, Arkansas (approximate)","lat":36.18663,"lon":-94.54137,"type":"Pet Business","allTypes":["Pet Business"],"products":"Bulk Dog Treats","state":"Arkansas"},
   {"name":"High Desert Good Boy Club","clientName":"High Desert Good Boy Club","address":"Rosamond, California (approximate)","lat":34.87147,"lon":-118.21584,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"California"},
   {"name":"Sasquatch's Den","clientName":"Sasquatch's Den","address":"Sasquatch's Candy Den, 91, Sugarberry Trail, Hochatown, McCurtain County, Oklahoma, United States","lat":34.17462,"lon":-94.76962,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Thematic Dog Treats","state":"Oklahoma"},
   {"name":"Santa Barbara Company","clientName":"The Santa Barbara Company","address":"214 E Victoria St, Santa Barbara, CA 93101, USA","lat":34.4267579,"lon":-119.70291160000001,"type":"Boutique","allTypes":["Boutique"],"products":"Destination Dog Treats","state":"California"},
@@ -743,7 +743,7 @@ const markers = [
   {"name":"Luxeon Pups","clientName":"Luxeon Pups","address":"Berkley, Michigan (approximate)","lat":42.50309,"lon":-83.18354,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, UPC","state":"Michigan"},
   {"name":"Paws & Purpose","clientName":"Paws & Purpose","address":"Limon, Colorado (approximate)","lat":39.26317,"lon":-103.68777,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Colorado"},
   {"name":"Carbon Hound USA","clientName":"Carbon Hound USA","address":"Moody, Texas (approximate)","lat":31.30823,"lon":-97.3614,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Texas"},
-  {"name":"Four Seasons Naples","clientName":"Four Seasons Naples","address":"Naples Beach Club - Four Seasons Resort, Gulf Shore Boulevard North, Golf Drive Estates, Coquina Sands, Naples, Collier County, Florida, 34102, United States","lat":26.15656,"lon":-81.80878,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Poop Bag Dispenser","state":"Florida"},
+  {"name":"Naples Beach Club, a Four Seasons Resort","clientName":"Naples Beach Club, a Four Seasons Resort","address":"Naples, Florida (approximate)","lat":26.1422,"lon":-81.79429,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Poop Bag Dispenser","state":"Florida"},
   {"name":"Compass Rose Cafe","clientName":"Compass Rose Cafe","address":"Brookings, Oregon (approximate)","lat":42.05213,"lon":-124.28329,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Oregon"},
   {"name":"Printwerx / Gilbert Made by Printwerx","clientName":"Printwerx / Gilbert Made by Printwerx","address":"Gilbert, Arizona (approximate)","lat":33.35276,"lon":-111.78904,"type":"Faire Client","allTypes":["Faire Client","Gift Shop"],"products":"Destination Dog Treats","state":"Arizona"},
   {"name":"The sipz bar","clientName":"The sipz bar","address":"Corona, California (approximate)","lat":33.87529,"lon":-117.56644,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"California"},
@@ -767,7 +767,11 @@ const markers = [
   {"name":"Lutha Pets LLC","clientName":"Lutha Pets LLC","address":"Rockwall, Texas (approximate)","lat":32.89235,"lon":-96.4067,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Texas"},
   {"name":"Tampa EDITION","clientName":"Tampa EDITION","address":"The Tampa EDITION, 500, Channelside Drive, Wilhelmina, Harbour Island, Tampa, Hillsborough County, Florida, 33602, United States","lat":27.94379,"lon":-82.45087,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Florida"},
   {"name":"Camp Comus, LLC","clientName":"Camp Comus, LLC","address":"Barnesville, Maryland (approximate)","lat":39.22066,"lon":-77.37749,"type":"Campground","allTypes":["Campground"],"products":"Custom Dog Treats","state":"Maryland"},
-  {"name":"K9 HydroFit","clientName":"K9 HydroFit","address":"Houston, Texas (approximate)","lat":29.75894,"lon":-95.3677,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Texas"}
+  {"name":"K9 HydroFit","clientName":"K9 HydroFit","address":"Houston, Texas (approximate)","lat":29.75894,"lon":-95.3677,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Texas"},
+  {"name":"Kaden’s Paws","clientName":"Kaden’s Paws","address":"Boca Raton, Florida (approximate)","lat":26.35869,"lon":-80.0831,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Florida"},
+  {"name":"Wagwild","clientName":"Wagwild","address":"Norwich, Connecticut (approximate)","lat":41.52436,"lon":-72.07591,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Connecticut"},
+  {"name":"Salty Dog","clientName":"Salty Dog","address":"Salty Dog Way, Falmouth, Cumberland County, Maine, 04105, United States","lat":43.74276,"lon":-70.22786,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Maine"},
+  {"name":"Scooptacular","clientName":"Scooptacular","address":"Scooptacular, 5150, West Baseline Road, Laveen, Phoenix, Maricopa County, Arizona, 85339, United States","lat":33.37796,"lon":-112.17082,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Arizona"}
 ];
 const typeColors = {
   "Hotel": {color:"#3498DB",emoji:"🏨"},
