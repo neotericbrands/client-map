@@ -61,7 +61,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <body>
 <div class="header">
   <h1>&#128021; Neoteric Brands Client Map</h1>
-  <div class="stats"><strong>593</strong> locations &bull; <strong>49</strong> states/regions</div>
+  <div class="stats"><strong>594</strong> locations &bull; <strong>49</strong> states/regions</div>
   <div class="controls">
     <select id="stateFilter">
       <option value="all">All States</option>
@@ -73,7 +73,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <option value="Colorado">Colorado (84)</option>
 <option value="Connecticut">Connecticut (2)</option>
 <option value="Delaware">Delaware (3)</option>
-<option value="Florida">Florida (26)</option>
+<option value="Florida">Florida (27)</option>
 <option value="Georgia">Georgia (12)</option>
 <option value="Hawaii">Hawaii (4)</option>
 <option value="Idaho">Idaho (5)</option>
@@ -117,7 +117,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
     </select>
     <select id="typeFilter">
       <option value="all">All Types</option>
-<option value="Hotel">Hotel (163)</option>
+<option value="Hotel">Hotel (164)</option>
 <option value="Restaurant / Bar / Cafe / Bakery">Restaurant / Bar / Cafe / Bakery (106)</option>
 <option value="Gift Shop">Gift Shop (93)</option>
 <option value="Pet Business">Pet Business (79)</option>
@@ -148,7 +148,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 </div>
 <div class="legend">
   <h3>Client Types</h3>
-  <div class="legend-item" data-type="Hotel"><span class="legend-dot" style="background:#3498DB">🏨</span>Hotel (163)</div>
+  <div class="legend-item" data-type="Hotel"><span class="legend-dot" style="background:#3498DB">🏨</span>Hotel (164)</div>
   <div class="legend-item" data-type="Restaurant / Bar / Cafe / Bakery"><span class="legend-dot" style="background:#E74C3C">🍽️</span>Restaurant / Bar / Cafe / Bakery (106)</div>
   <div class="legend-item" data-type="Gift Shop"><span class="legend-dot" style="background:#9B59B6">🎁</span>Gift Shop (93)</div>
   <div class="legend-item" data-type="Pet Business"><span class="legend-dot" style="background:#9CCC65">📍</span>Pet Business (79)</div>
@@ -258,6 +258,7 @@ const markers = [
   {"name":"Four Seasons Hotel Toronto","clientName":"Four Seasons Toronto","address":"60 Yorkville Ave, Toronto, ON M4W 0A4, Canada","lat":43.671994999999995,"lon":-79.3897969,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Ontario"},
   {"name":"DEAN & DELUCA HAWAII - RITZ-CARLTON STORE","clientName":"Dean & Deluca Hawaii","address":"383 Kalaimoku St, Honolulu, HI 96815, USA","lat":21.282587499999998,"lon":-157.8304536,"type":"General Retail","allTypes":["General Retail"],"products":"Custom Dog Treats","state":"Hawaii"},
   {"name":"La Grande Orange Grocery & Pizzeria","clientName":"La Grande Orange","address":"4410 N 40th St, Phoenix, AZ 85018, USA","lat":33.5022458,"lon":-111.99573869999999,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Arizona"},
+  {"name":"Sky Market","clientName":"Sky Market (Denver Airport) / JAF Concessions","address":"8500 Peña Blvd, Denver, CO 80249, USA","lat":39.8632418,"lon":-104.674048,"type":"Airport Gift Shop","allTypes":["Airport Gift Shop"],"products":"Destination Dog Treats","state":"Colorado"},
   {"name":"Austin Beerworks","clientName":"Austin Beerworks","address":"3001 Industrial Terrace, Austin, TX 78758, USA","lat":30.379547300000002,"lon":-97.72978909999999,"type":"Brewery","allTypes":["Brewery"],"products":"Custom Dog Treats","state":"Texas"},
   {"name":"Four Seasons Hotel Los Angeles At Beverly Hills","clientName":"Four Seasons Los Angeles","address":"300 S Doheny Dr, Los Angeles, CA 90048, USA","lat":34.073022699999996,"lon":-118.38923369999999,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"California"},
   {"name":"The Butcher's Daughter","clientName":"The Butcher's Daughter","address":"1205 Abbot Kinney Blvd, Venice, CA 90291, USA","lat":33.9916583,"lon":-118.4692083,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"California"},
@@ -268,7 +269,6 @@ const markers = [
   {"name":"The Westin Savannah Harbor Golf Resort & Spa","clientName":"Westin Savannah","address":"1 Resort Dr, Savannah, GA 31421, USA","lat":32.083337,"lon":-81.08529399999999,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Georgia"},
   {"name":"Vespera Resort on Pismo Beach, Autograph Collection","clientName":"Vespera Resort on Pismo Beach","address":"147 Stimson Ave, Pismo Beach, CA 93449, USA","lat":35.138250899999996,"lon":-120.641641,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"California"},
   {"name":"Meat & Cheese","clientName":"Meat & Cheese","address":"Meat & Cheese, 319, East Hopkins Avenue, Aspen, Pitkin County, Colorado, 81611, United States","lat":39.18988,"lon":-106.82038,"type":"Faire Client","allTypes":["Faire Client","General Retail","Restaurant / Bar / Cafe / Bakery"],"products":"Destination Dog Treats","state":"Colorado"},
-  {"name":"Sky Market","clientName":"Sky Market (Denver Airport) / JAF Concessions","address":"8500 Peña Blvd, Denver, CO 80249, USA","lat":39.8632418,"lon":-104.674048,"type":"Airport Gift Shop","allTypes":["Airport Gift Shop"],"products":"Destination Dog Treats","state":"Colorado"},
   {"name":"Wholesome Hound Natural Pet Market","clientName":"Wholesome Hound","address":"198 Tamiami Trl N, Naples, FL 34102, USA","lat":26.1494256,"lon":-81.7955403,"type":"Pet Business","allTypes":["Pet Business"],"products":"Bulk Dog Treats","state":"Florida"},
   {"name":"The New York EDITION","clientName":"New York EDITION","address":"5 Madison Ave, New York, NY 10010, USA","lat":40.741285999999995,"lon":-73.98735769999999,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"New York"},
   {"name":"Claws","clientName":"Claws Maine","address":"743 Main St, Rockland, ME 04841, USA","lat":44.111764900000004,"lon":-69.10663439999999,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Maine"},
@@ -296,8 +296,10 @@ const markers = [
   {"name":"Four Seasons Hotel Denver","clientName":"Four Seasons Denver","address":"1111 14th St, Denver, CO 80202, USA","lat":39.7464844,"lon":-104.9981872,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Colorado"},
   {"name":"Taconic Distillery, LLC","clientName":"Taconic Distillery","address":"179 Bowen Rd, Stanfordville, NY 12581, USA","lat":41.8870635,"lon":-73.7284347,"type":"Distillery","allTypes":["Distillery"],"products":"Custom Dog Treats","state":"New York"},
   {"name":"The Westin Wilmington","clientName":"Westin Wilmington","address":"818 Shipyard Dr, Wilmington, DE 19801, USA","lat":39.7306011,"lon":-75.56348799999999,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Mini Oat Cookies, Chocolate Chip Cookie Bites, Popcorn, Gummy Fruit Slices","state":"Delaware"},
+  {"name":"Collar and Bone","clientName":"Collar & Bone","address":"421 Washington St # 103, Cape May, NJ 08204, USA","lat":38.9327823,"lon":-74.9228923,"type":"Pet Business","allTypes":["Pet Business"],"products":"Destination Dog Treats","state":"New Jersey"},
   {"name":"Tomlinson's Feed","clientName":"Tomlinson's Feed","address":"10104 Ranch Rd 2338 Ste 130, Georgetown, TX 78633, USA","lat":30.743355399999995,"lon":-97.80089369999999,"type":"Pet Business","allTypes":["Pet Business","Quotient Client"],"products":"Custom Dog Treats","state":"Texas"},
   {"name":"Customedica Pharmacy Boise (North End)","clientName":"Customedica Pharmacy","address":"1915 W State St, Boise, ID 83702, USA","lat":43.6255332,"lon":-116.21467949999999,"type":"Pharmacy","allTypes":["Pharmacy"],"products":"Destination Dog Treats","state":"Idaho"},
+  {"name":"The Sock Parlour","clientName":"The Sock Parlour","address":"The Sock Parlour, 10064, Donner Pass Road, Truckee, Nevada County, California, 96161, United States","lat":39.32812,"lon":-120.18495,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"California"},
   {"name":"The Mutt Market","clientName":"The Mutt Market","address":"Martinsburg, West Virginia (approximate)","lat":39.45625,"lon":-77.96396,"type":"Pet Business","allTypes":["Pet Business"],"products":"Bulk Dog Treats, Destination Dog Treats","state":"West Virginia"},
   {"name":"Sky Dine","clientName":"Sky Dine","address":"Sioux Falls, South Dakota (approximate)","lat":43.5476,"lon":-96.72936,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"South Dakota"},
   {"name":"The Candler Hotel Atlanta, Curio Collection by Hilton","clientName":"The Candler Hotel","address":"127 Peachtree Rd NE, Atlanta, GA 30303, USA","lat":33.7569355,"lon":-84.3876751,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, Refresh Kit","state":"Georgia"},
@@ -310,6 +312,7 @@ const markers = [
   {"name":"La Valencia Hotel","clientName":"La Valencia Hotel","address":"1132 Prospect St, La Jolla, CA 92037, USA","lat":32.848638099999995,"lon":-117.2736945,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"California"},
   {"name":"Rellik Winery","clientName":"Rellik Winery","address":"970 Old Stage Rd, Central Point, OR 97502, USA","lat":42.3305541,"lon":-122.96071369999999,"type":"Winery","allTypes":["Winery"],"products":"Custom Dog Treats","state":"Oregon"},
   {"name":"The Yard McKinney TX","clientName":"The Yard","address":"107 S Church St, McKinney, TX 75069, USA","lat":33.1963957,"lon":-96.61715900000002,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Texas"},
+  {"name":"The Ritz-Carlton Key Biscayne, Miami","clientName":"Ritz Carlton Key Biscayne","address":"455 Grand Bay Drive, Key Biscayne, Miami, FL 33149, USA","lat":25.6915779,"lon":-80.1579217,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Florida"},
   {"name":"Kimpton Hotel Eventi","clientName":"Hotel Eventi","address":"851 6th Ave, New York, NY 10001, USA","lat":40.747022199999996,"lon":-73.9900333,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"New York"},
   {"name":"Ambassador Hotel Oklahoma City, Autograph Collection","clientName":"Ambassador Hotel Oklahoma City, Autograph Collection","address":"1200 N Walker Ave, Oklahoma City, OK 73103, USA","lat":35.480145199999995,"lon":-97.52092499999999,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Oklahoma"},
   {"name":"The Summit Hotel","clientName":"The Summit Hotel","address":"5345 Medpace Way, Cincinnati, OH 45227, USA","lat":39.158764999999995,"lon":-84.4030781,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Ohio"},
@@ -344,7 +347,6 @@ const markers = [
   {"name":"GuapoDog Pet Supply","clientName":"GuapoDog","address":"Snowmass Mall, 11 Daly Ln, Snowmass Village, CO 81615, USA","lat":39.207272499999995,"lon":-106.9541924,"type":"Faire Client","allTypes":["Faire Client","Pet Business"],"products":"Destination Dog Treats","state":"Colorado"},
   {"name":"Copper Mountain Mercantile","clientName":"Copper Mountain Mercantile","address":"194 Copper Cir Unit A1A, Frisco, CO 80443, USA","lat":39.500681799999995,"lon":-106.156691,"type":"Faire Client","allTypes":["Faire Client","Gift Shop"],"products":"Destination Dog Treats","state":"Colorado"},
   {"name":"Silvers Bagel Bar and Peak Provisions","clientName":"Silvers Aspen","address":"710 E Durant Ave, Aspen, CO 81611, USA","lat":39.18687990000001,"lon":-106.81624049999999,"type":"Faire Client","allTypes":["Faire Client","Restaurant / Bar / Cafe / Bakery"],"products":"Destination Dog Treats","state":"Colorado"},
-  {"name":"Collar and Bone","clientName":"Collar & Bone","address":"421 Washington St # 103, Cape May, NJ 08204, USA","lat":38.9327823,"lon":-74.9228923,"type":"Pet Business","allTypes":["Pet Business"],"products":"Destination Dog Treats","state":"New Jersey"},
   {"name":"Hard Rock Hotel & Casino Sioux City","clientName":"Hard Rock Hotel & Casino Sioux City","address":"Hard Rock Hotel & Casino Sioux City, 111, 3rd Street, Sioux City, Woodbury County, Iowa, 51101, United States","lat":42.49364,"lon":-96.40909,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats, M&Ms, Gummy Fruit Slices","state":"Iowa"},
   {"name":"North Woods USA","clientName":"North Woods Utah","address":"323 Main St, Park City, UT 84060, USA","lat":40.642317,"lon":-111.495317,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"Utah"},
   {"name":"Four Seasons Hotel San Francisco at Embarcadero","clientName":"Four Seasons Hotel San Francisco at Embarcadero","address":"222 Sansome St, San Francisco, CA 94104, USA","lat":37.7924766,"lon":-122.40081819999999,"type":"Hotel","allTypes":["Hotel"],"products":"Trail Mix","state":"California"},
@@ -356,7 +358,6 @@ const markers = [
   {"name":"Belle Shain Kennels & Farm","clientName":"Belle Shain Kennels & Farm","address":"12668 River Creek Dr, Fairhope, AL 36532, USA","lat":30.475165599999997,"lon":-87.80725199999999,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Alabama"},
   {"name":"PEJU Winery","clientName":"Peju Winery","address":"8466 St Helena Hwy, Rutherford, CA 94573, USA","lat":38.455482599999996,"lon":-122.41805259999998,"type":"Winery","allTypes":["Winery"],"products":"Destination Dog Treats","state":"California"},
   {"name":"Molson Coors","clientName":"Molson Coors/Golden Brewery","address":"311 10th St, Golden, CO 80401, USA","lat":39.757398699999996,"lon":-105.2190198,"type":"Brewery","allTypes":["Brewery"],"products":"Custom Dog Treats","state":"Colorado"},
-  {"name":"The Sock Parlour","clientName":"The Sock Parlour","address":"The Sock Parlour, 10064, Donner Pass Road, Truckee, Nevada County, California, 96161, United States","lat":39.32812,"lon":-120.18495,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"California"},
   {"name":"Legends Gifts","clientName":"Legends Gifts","address":"424 Broadway, Nashville, TN 37203, USA","lat":36.1608383,"lon":-86.77837799999999,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"Tennessee"},
   {"name":"Diggidy Dog","clientName":"Diggidy Dog","address":"N.E Corner of Ocean Ave and, Monte Verde St, Carmel-By-The-Sea, CA 93921, USA","lat":36.5552376,"lon":-121.9242865,"type":"Pet Business","allTypes":["Pet Business"],"products":"Destination Dog Treats, Bulk Dog Treats","state":"California"},
   {"name":"The Bennington Napa Valley","clientName":"The Bennington Napa Valley","address":"1300 First Street Napa Mall #345, Napa, CA 94559, USA","lat":38.298199499999996,"lon":-122.28845220000001,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"California"},
