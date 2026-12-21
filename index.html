@@ -61,7 +61,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <body>
 <div class="header">
   <h1>&#128021; Neoteric Brands Client Map</h1>
-  <div class="stats"><strong>594</strong> locations &bull; <strong>49</strong> states/regions</div>
+  <div class="stats"><strong>597</strong> locations &bull; <strong>49</strong> states/regions</div>
   <div class="controls">
     <select id="stateFilter">
       <option value="all">All States</option>
@@ -73,7 +73,7 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <option value="Colorado">Colorado (84)</option>
 <option value="Connecticut">Connecticut (2)</option>
 <option value="Delaware">Delaware (3)</option>
-<option value="Florida">Florida (27)</option>
+<option value="Florida">Florida (28)</option>
 <option value="Georgia">Georgia (12)</option>
 <option value="Hawaii">Hawaii (4)</option>
 <option value="Idaho">Idaho (5)</option>
@@ -100,13 +100,13 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <option value="Ohio">Ohio (5)</option>
 <option value="Oklahoma">Oklahoma (3)</option>
 <option value="Ontario">Ontario (2)</option>
-<option value="Oregon">Oregon (12)</option>
+<option value="Oregon">Oregon (13)</option>
 <option value="Pennsylvania">Pennsylvania (15)</option>
 <option value="Quebec">Quebec (1)</option>
 <option value="South Carolina">South Carolina (6)</option>
 <option value="South Dakota">South Dakota (3)</option>
 <option value="Tennessee">Tennessee (8)</option>
-<option value="Texas">Texas (123)</option>
+<option value="Texas">Texas (124)</option>
 <option value="Utah">Utah (10)</option>
 <option value="Vermont">Vermont (1)</option>
 <option value="Virginia">Virginia (5)</option>
@@ -118,9 +118,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
     <select id="typeFilter">
       <option value="all">All Types</option>
 <option value="Hotel">Hotel (164)</option>
-<option value="Restaurant / Bar / Cafe / Bakery">Restaurant / Bar / Cafe / Bakery (106)</option>
+<option value="Restaurant / Bar / Cafe / Bakery">Restaurant / Bar / Cafe / Bakery (107)</option>
 <option value="Gift Shop">Gift Shop (93)</option>
-<option value="Pet Business">Pet Business (79)</option>
+<option value="Pet Business">Pet Business (81)</option>
 <option value="Faire Client">Faire Client (29)</option>
 <option value="General Retail">General Retail (20)</option>
 <option value="Brewery">Brewery (18)</option>
@@ -149,9 +149,9 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-
 <div class="legend">
   <h3>Client Types</h3>
   <div class="legend-item" data-type="Hotel"><span class="legend-dot" style="background:#3498DB">🏨</span>Hotel (164)</div>
-  <div class="legend-item" data-type="Restaurant / Bar / Cafe / Bakery"><span class="legend-dot" style="background:#E74C3C">🍽️</span>Restaurant / Bar / Cafe / Bakery (106)</div>
+  <div class="legend-item" data-type="Restaurant / Bar / Cafe / Bakery"><span class="legend-dot" style="background:#E74C3C">🍽️</span>Restaurant / Bar / Cafe / Bakery (107)</div>
   <div class="legend-item" data-type="Gift Shop"><span class="legend-dot" style="background:#9B59B6">🎁</span>Gift Shop (93)</div>
-  <div class="legend-item" data-type="Pet Business"><span class="legend-dot" style="background:#9CCC65">📍</span>Pet Business (79)</div>
+  <div class="legend-item" data-type="Pet Business"><span class="legend-dot" style="background:#9CCC65">📍</span>Pet Business (81)</div>
   <div class="legend-item" data-type="Faire Client"><span class="legend-dot" style="background:#00BCD4">🛍️</span>Faire Client (29)</div>
   <div class="legend-item" data-type="General Retail"><span class="legend-dot" style="background:#2ECC71">🏪</span>General Retail (20)</div>
   <div class="legend-item" data-type="Brewery"><span class="legend-dot" style="background:#D35400">🍺</span>Brewery (18)</div>
@@ -461,6 +461,8 @@ const markers = [
   {"name":"Westin Austin at the Domain","clientName":"Westin Austin at the Domain","address":"Austin, Texas (approximate)","lat":30.27113,"lon":-97.7437,"type":"Hotel","allTypes":["Hotel","Faire Client"],"products":"Destination Dog Treats","state":"Texas"},
   {"name":"Only In Palm Springs","clientName":"Only In Palm Springs","address":"Palm Springs, California (approximate)","lat":33.82463,"lon":-116.5403,"type":"Gift Shop","allTypes":["Gift Shop"],"products":"Destination Dog Treats","state":"California"},
   {"name":"The Pet Nook LLC","clientName":"The Pet Nook LLC","address":"Hodgenville, Kentucky (approximate)","lat":37.57375,"lon":-85.74035,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, UPC, Destination Dog Treats","state":"Kentucky"},
+  {"name":"Omni Hotels & Resorts","clientName":"Omni Hotels & Resorts","address":"Omni Louisville Hotel, 400, South 2nd Street, Louisville, Jefferson County, Kentucky, 40202, United States","lat":38.25218,"lon":-85.75488,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Kentucky"},
+  {"name":"Puppy Community","clientName":"Puppy Community","address":"Little Rock, Arkansas (approximate)","lat":34.74651,"lon":-92.28963,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Arkansas"},
   {"name":"Danzeisen Dairy - Creamery Store - Laveen","clientName":"Danzeisen Dairy - Creamery Store - Laveen","address":"Laveen, Arizona (approximate)","lat":33.36188,"lon":-112.15339,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Destination Dog Treats","state":"Arizona"},
   {"name":"Doggie Salon & Spa","clientName":"Doggie Salon & Spa","address":"San Luis Obispo, California (approximate)","lat":35.35402,"lon":-120.37572,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"California"},
   {"name":"Talking Rock","clientName":"Talking Rock","address":"Talking Rock Ranch, Yavapai County, Arizona, United States","lat":34.76422,"lon":-112.58069,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Arizona"},
@@ -718,13 +720,11 @@ const markers = [
   {"name":"Dolce Bagel","clientName":"Dolce Bagel","address":"Dolce Bagel & Cafe, 830, West Bay Avenue, Bay Ridge Estates, Barnegat Township, Ocean County, New Jersey, 08005, United States","lat":39.75671,"lon":-74.23593,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"New Jersey"},
   {"name":"Rudeboy's Remedy","clientName":"Rudeboy's Remedy","address":"Atlantis, Florida (approximate)","lat":26.5909,"lon":-80.10088,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Florida"},
   {"name":"Leo's Pet Store","clientName":"Leo's Pet Store","address":"Pagosa Springs, Colorado (approximate)","lat":37.26957,"lon":-107.01082,"type":"Faire Client","allTypes":["Faire Client","Pet Business"],"products":"Bulk Dog Treats","state":"Colorado"},
-  {"name":"Omni Hotels & Resorts","clientName":"Omni Hotels & Resorts","address":"Omni Louisville Hotel, 400, South 2nd Street, Louisville, Jefferson County, Kentucky, 40202, United States","lat":38.25218,"lon":-85.75488,"type":"Hotel","allTypes":["Hotel"],"products":"Custom Dog Treats","state":"Kentucky"},
   {"name":"Camp Lucy","clientName":"Camp Lucy","address":"Camp Lucy, 3509, Dripping Springs, Hays County, Texas, 78620, United States","lat":30.18096,"lon":-98.14702,"type":"Faire Client","allTypes":["Faire Client","Hotel"],"products":"Destination Dog Treats","state":"Texas"},
   {"name":"FPM Kennels","clientName":"FPM Kennels","address":"Milan, Tennessee (approximate)","lat":35.91982,"lon":-88.75902,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, UPC","state":"Tennessee"},
   {"name":"Rosie's Cafe & Parlor","clientName":"Rosie's Cafe & Parlor","address":"Ithaca, New York (approximate)","lat":42.43742,"lon":-76.54837,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"New York"},
   {"name":"Rex & Simba Inc","clientName":"Rex & Simba Inc","address":"Westfield, Indiana (approximate)","lat":40.04282,"lon":-86.12749,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, UPC, Bulk Dog Treats","state":"Indiana"},
   {"name":"The General Store","clientName":"The General Store","address":"The General Store, West Exchange Avenue, Fort Worth Stockyards National Historic District, Fort Worth, Tarrant County, Texas, 76106, United States","lat":32.78872,"lon":-97.34935,"type":"Faire Client","allTypes":["Faire Client","Gift Shop"],"products":"Destination Dog Treats","state":"Texas"},
-  {"name":"Puppy Community","clientName":"Puppy Community","address":"Little Rock, Arkansas (approximate)","lat":34.74651,"lon":-92.28963,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Arkansas"},
   {"name":"Munch","clientName":"Munch","address":"Tasty Munch, 11611, Katy Freeway, Houston, Harris County, Texas, 77079, United States","lat":29.78379,"lon":-95.58864,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats, UPC","state":"Texas"},
   {"name":"The Marion General Store","clientName":"The Marion General Store","address":"Marion, Massachusetts (approximate)","lat":41.7001,"lon":-70.76281,"type":"General Retail","allTypes":["General Retail"],"products":"Custom Dog Treats","state":"Massachusetts"},
   {"name":"Reauxd Dogs","clientName":"Reauxd Dogs","address":"Brookshire, Texas (approximate)","lat":29.78606,"lon":-95.95107,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, Bulk Dog Treats","state":"Texas"},
@@ -772,7 +772,10 @@ const markers = [
   {"name":"Kaden’s Paws","clientName":"Kaden’s Paws","address":"Boca Raton, Florida (approximate)","lat":26.35869,"lon":-80.0831,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Florida"},
   {"name":"Wagwild","clientName":"Wagwild","address":"Norwich, Connecticut (approximate)","lat":41.52436,"lon":-72.07591,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Connecticut"},
   {"name":"Salty Dog","clientName":"Salty Dog","address":"Salty Dog Way, Falmouth, Cumberland County, Maine, 04105, United States","lat":43.74276,"lon":-70.22786,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Maine"},
-  {"name":"Scooptacular","clientName":"Scooptacular","address":"Scooptacular, 5150, West Baseline Road, Laveen, Phoenix, Maricopa County, Arizona, 85339, United States","lat":33.37796,"lon":-112.17082,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Arizona"}
+  {"name":"Scooptacular","clientName":"Scooptacular","address":"Scooptacular, 5150, West Baseline Road, Laveen, Phoenix, Maricopa County, Arizona, 85339, United States","lat":33.37796,"lon":-112.17082,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Arizona"},
+  {"name":"Beth’s burger bar","clientName":"Beth’s burger bar","address":"Beth's Burger Bar, 5145, South Orange Avenue, Edgewood, Orange County, Florida, 32809, United States","lat":28.48612,"lon":-81.37213,"type":"Restaurant / Bar / Cafe / Bakery","allTypes":["Restaurant / Bar / Cafe / Bakery"],"products":"Custom Dog Treats","state":"Florida"},
+  {"name":"Bay Breeze Boarding and Grooming","clientName":"Bay Breeze Boarding and Grooming","address":"Warrenton, Oregon (approximate)","lat":46.1651,"lon":-123.92376,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats, UPC","state":"Oregon"},
+  {"name":"Stacy’s Dog Grooming","clientName":"Stacy’s Dog Grooming","address":"La Porte, Texas (approximate)","lat":29.66578,"lon":-95.01937,"type":"Pet Business","allTypes":["Pet Business"],"products":"Custom Dog Treats","state":"Texas"}
 ];
 const typeColors = {
   "Hotel": {color:"#3498DB",emoji:"🏨"},
